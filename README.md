@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,gitlab,linux,ubuntu,vscode,datagrip&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,gitlab,linux,ubuntu,vscode,visualstudio,datagrip&theme=dark" />
 </p>
 
 <p align="center">
